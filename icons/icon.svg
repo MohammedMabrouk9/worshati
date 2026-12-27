@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8C5327"/>
+      <stop offset="100%" stop-color="#5B3316"/>
+    </linearGradient>
+    <linearGradient id="woodL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9A76E"/>
+      <stop offset="100%" stop-color="#B97F43"/>
+    </linearGradient>
+    <linearGradient id="woodR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CFA06A"/>
+      <stop offset="100%" stop-color="#AD7238"/>
+    </linearGradient>
+    <linearGradient id="epoxy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2FC6CC"/>
+      <stop offset="100%" stop-color="#0E6E73"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Desk legs -->
+  <rect x="108" y="294" width="28" height="106" rx="10" fill="#2A1F18"/>
+  <rect x="376" y="294" width="28" height="106" rx="10" fill="#2A1F18"/>
+  <!-- Desk top base shadow -->
+  <rect x="74" y="268" width="364" height="44" rx="14" fill="#3B2719"/>
+  <!-- Desk top surface (wood + epoxy river) -->
+  <clipPath id="topClip">
+    <rect x="74" y="136" width="364" height="148" rx="22"/>
+  </clipPath>
+  <g clip-path="url(#topClip)">
+    <rect x="74" y="136" width="364" height="148" fill="url(#epoxy)"/>
+    <path d="M74 136 L218 136 C202 170 242 200 226 240 C218 260 224 274 230 284 L74 284 Z" fill="url(#woodL)"/>
+    <path d="M438 136 L296 136 C280 172 320 202 302 242 C294 260 300 274 306 284 L438 284 Z" fill="url(#woodR)"/>
+    <!-- Subtle epoxy sheen -->
+    <path d="M244 136 C234 176 266 206 254 252 L274 252 C286 206 254 176 264 136 Z" fill="#FFFFFF" opacity="0.28"/>
+    <!-- Subtle wood grain lines -->
+    <path d="M104 166 Q148 158 186 172" stroke="#8C5327" stroke-width="5" fill="none" opacity="0.32" stroke-linecap="round"/>
+    <path d="M98 214 Q146 226 196 208" stroke="#8C5327" stroke-width="5" fill="none" opacity="0.28" stroke-linecap="round"/>
+    <path d="M326 178 Q372 164 416 180" stroke="#8C5327" stroke-width="5" fill="none" opacity="0.30" stroke-linecap="round"/>
+    <path d="M332 230 Q374 242 414 224" stroke="#8C5327" stroke-width="5" fill="none" opacity="0.26" stroke-linecap="round"/>
+  </g>
+  <rect x="74" y="136" width="364" height="148" rx="22" fill="none" stroke="#F7F4EF" stroke-width="8" opacity="0.88"/>
+</svg>
